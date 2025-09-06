@@ -1,0 +1,14 @@
+[theme]
+base="light"
+primaryColor="#0366d6"
+backgroundColor="white"
+secondaryBackgroundColor="#eaf3fb"
+textColor="#002244"
+linkColor="#1a73e8"
+baseRadius="full"
+buttonRadius="0.375rem"
+
+[theme.sidebar]
+backgroundColor="#f3f7fb"
+secondaryBackgroundColor="#eaf3fb"
+primaryColor="#0056b3"
